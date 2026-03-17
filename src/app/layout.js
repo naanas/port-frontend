@@ -2,7 +2,7 @@ import './globals.css';
 import DynamicBackground from '../components/DynamicBackground';
 
 export const metadata = {
-  title: 'Minimalist Portfolio',
+  title: 'Annas Anuraga Portfolio',
   description: 'A premium, minimal, performant web portfolio.',
 };
 

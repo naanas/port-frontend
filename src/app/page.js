@@ -2,7 +2,7 @@ import PortfolioShell from '../components/PortfolioShell';
 
 async function getProfile() {
   try {
-    const res = await fetch('http://localhost:3001/api/profile', { cache: 'no-store' });
+    const res = await fetch('http://port-backend-production-4bb5.up.railway.app/api/profile', { cache: 'no-store' });
     if (!res.ok) throw new Error();
     return res.json();
   } catch {
@@ -16,7 +16,7 @@ async function getProfile() {
 
 async function getProjects() {
   try {
-    const res = await fetch('http://localhost:3001/api/projects', { cache: 'no-store' });
+    const res = await fetch('http://port-backend-production-4bb5.up.railway.app/api/projects', { cache: 'no-store' });
     if (!res.ok) throw new Error();
     return res.json();
   } catch {
@@ -29,22 +29,22 @@ async function getProjects() {
 
 async function getSkills() {
   try {
-    const res = await fetch('http://localhost:3001/api/skills', { cache: 'no-store' });
+    const res = await fetch('http://port-backend-production-4bb5.up.railway.app/api/skills', { cache: 'no-store' });
     if (!res.ok) throw new Error();
     return res.json();
   } catch {
     return [
       { id: 1, name: 'React / Next.js', category: 'Frontend', proficiency: 92 },
-      { id: 2, name: 'Node.js',          category: 'Backend',  proficiency: 90 },
-      { id: 3, name: 'PostgreSQL',        category: 'Database', proficiency: 85 },
+      { id: 2, name: 'Node.js', category: 'Backend', proficiency: 90 },
+      { id: 3, name: 'PostgreSQL', category: 'Database', proficiency: 85 },
     ];
   }
 }
 
 export default async function Home() {
-  const profile  = await getProfile();
+  const profile = await getProfile();
   const projects = await getProjects();
-  const skills   = await getSkills();
+  const skills = await getSkills();
 
   const groupedSkills = skills.reduce((acc, skill) => {
     if (!acc[skill.category]) acc[skill.category] = [];
