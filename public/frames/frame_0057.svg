@@ -1,0 +1,13 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+          <stop offset="50%" stop-color="#8a2be2" stop-opacity="0.3" />
+          <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="800" height="600" fill="#000000" />
+      <g transform="rotate(342 400 300)">
+        <ellipse cx="369.09830056250524" cy="340.45084971874735" rx="109.54915028125265" ry="197.55282581475768" fill="url(#glow)" />
+      </g>
+    </svg>
