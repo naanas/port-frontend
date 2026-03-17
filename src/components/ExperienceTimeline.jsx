@@ -13,7 +13,7 @@ export default function ExperienceTimeline() {
   const [activeEntry, setActiveEntry] = useState(null);
 
   useEffect(() => {
-    fetch('http://localhost:3001/api/experience')
+    fetch('http://port-backend-production-4bb5.up.railway.app/api/experience')
       .then(r => r.json())
       .then(data => {
         setEntries(data);
